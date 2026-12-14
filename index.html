@@ -2481,5 +2481,27 @@ $('#glQ').addEventListener('input',e=>{const q=e.target.value.toLowerCase().norm
 })();
 </script>
 
+<!-- ===== Módulo básico 2.0: Planos desde cero ===== -->
+<style>
+nav .lx-ext{background:var(--bg);font-weight:500;border:0;border-bottom:4px solid #0b3d91!important;flex:none}
+nav .lx-ext b{background:#ffd400;color:#121212;border-radius:6px;padding:0 5px;font-size:12px;margin-left:4px}
+.lx-basic{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:light-dark(#fff8d6,#2d2810);border:2px solid #ffd400;border-radius:16px;padding:14px 16px;margin:14px 0}
+.lx-basic p{margin:0;max-width:62ch}
+.lx-basic a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;background:#0b3d91;color:#fff;text-decoration:none;font-weight:700}
+@media print{.lx-basic,nav .lx-ext{display:none!important}}
+</style>
+<script>
+(function(){
+  var URL='planos-desde-cero.html';
+  var t=document.querySelector('nav [data-v="plano"]');
+  if(t){var b=document.createElement('button');b.type='button';b.className='lx-ext';b.innerHTML='2.0 Planos desde cero<b>BÁSICO</b>';
+    b.addEventListener('click',function(){location.href=URL});t.insertAdjacentElement('beforebegin',b);}
+  var g=document.getElementById('mgrid');
+  if(g){g.insertAdjacentHTML('beforebegin','<div class="lx-basic"><p><b>Nuevo · Módulo básico 2.0: Planos desde cero.</b> Si nunca has leído un plano, empieza aquí: 12 temas paso a paso (escala, cotas, líneas, símbolos, cortes, ejes y niveles), una lámina interactiva y su evaluación. Después pasas a la lección 2.1 con la planta real de Guapi.</p><a href="'+URL+'">Abrir el módulo 2.0 →</a></div>');}
+  var lx=document.querySelector('#v-plano .lx');
+  if(lx){lx.insertAdjacentHTML('afterend','<div class="lx-basic"><p><b>¿Primera vez con planos?</b> Haz antes el módulo básico 2.0. Ahí aprendes desde cero lo que aquí aplicas sobre la planta real.</p><a href="'+URL+'">Ir al módulo 2.0 →</a></div>');}
+})();
+</script>
+
 </body>
 </html>
